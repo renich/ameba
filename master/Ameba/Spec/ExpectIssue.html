@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="generator" content="Crystal Docs 1.20.3">
+<meta name="generator" content="Crystal Docs 1.21.0">
 <meta name="crystal_docs.project_version" content="master">
 <meta name="crystal_docs.project_name" content="ameba">
 
@@ -109,6 +109,11 @@
       
     </li>
   
+  <li class=" " data-id="ameba/Ameba/AST/EnclosingLoopVisitor" data-name="ameba::ast::enclosingloopvisitor">
+      <a href="../../Ameba/AST/EnclosingLoopVisitor.html">EnclosingLoopVisitor</a>
+      
+    </li>
+  
   <li class=" " data-id="ameba/Ameba/AST/FlowExpression" data-name="ameba::ast::flowexpression">
       <a href="../../Ameba/AST/FlowExpression.html">FlowExpression</a>
       
@@ -146,6 +151,16 @@
   
 </ul>
 
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/AST/LoopBreakVisitor" data-name="ameba::ast::loopbreakvisitor">
+      <a href="../../Ameba/AST/LoopBreakVisitor.html">LoopBreakVisitor</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/AST/MacroCodeScanner" data-name="ameba::ast::macrocodescanner">
+      <a href="../../Ameba/AST/MacroCodeScanner.html">MacroCodeScanner</a>
       
     </li>
   
@@ -196,6 +211,11 @@
   
   <li class=" " data-id="ameba/Ameba/AST/Scope" data-name="ameba::ast::scope">
       <a href="../../Ameba/AST/Scope.html">Scope</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/AST/ScopeBuilding" data-name="ameba::ast::scopebuilding">
+      <a href="../../Ameba/AST/ScopeBuilding.html">ScopeBuilding</a>
       
     </li>
   
@@ -256,6 +276,11 @@
   
   <li class=" " data-id="ameba/Ameba/Ext/Location" data-name="ameba::ext::location">
       <a href="../../Ameba/Ext/Location.html">Location</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/Ext/Rescue" data-name="ameba::ext::rescue">
+      <a href="../../Ameba/Ext/Rescue.html">Rescue</a>
       
     </li>
   
@@ -1237,7 +1262,7 @@ issue.end_location.to_s.should eq <span class="s">&quot;source.cr:3:5&quot;</spa
 issue.message.should eq(
   <span class="s">&quot;Avoid chaining a method call on a do...end block.&quot;</span>
 )</code></pre>
-<p>Autocorrection can be tested using <code><a href="../../Ameba/Spec/ExpectIssue.html#expect_correction%28source%2Ccorrection%2C%2A%2Cfile%3D__FILE__%2Cline%3D__LINE__%29-instance-method">#expect_correction</a></code> after
+<p>Autocorrection can be tested using <code><a href="../../Ameba/Spec/ExpectIssue.html#expect_correction%28source%2Ccorrection%2C%2A%2Cfile%3D__FILE__%2Cline%3D__LINE__%2C%2A%2Areplacements%29-instance-method">#expect_correction</a></code> after
 <code><a href="../../Ameba/Spec/ExpectIssue.html#expect_issue%28rules%3ARule%3A%3ABase%7CEnumerable%28Rule%3A%3ABase%29%2Cannotated_code%3AString%2Cpath%3D%22%22%2C%2A%2Cfile%3D__FILE__%2Cline%3D__LINE__%2C%2A%2Areplacements%29-instance-method">#expect_issue</a></code>.</p>
 <pre><code class="language-crystal">source <span class="o">=</span> expect_issue subject, <span class="s">&lt;&lt;-CRYSTAL</span>
 <span class="s">  x % 2 == 0
@@ -1311,7 +1336,7 @@ issue messages with <code>[...]</code>:</p>
   </h2>
   
     
-      <a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/spec/expect_issue.cr#L96" target="_blank">
+      <a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/spec/expect_issue.cr#L96" target="_blank">
         ameba/spec/expect_issue.cr
       </a>
     
@@ -1340,7 +1365,7 @@ issue messages with <code>[...]</code>:</p>
   <ul class="list-summary">
     
       <li class="entry-summary">
-        <a href="#expect_correction%28source%2Ccorrection%2C%2A%2Cfile%3D__FILE__%2Cline%3D__LINE__%29-instance-method" class="signature"><strong>#expect_correction</strong>(source, correction, *, file = __FILE__, line = __LINE__)</a>
+        <a href="#expect_correction%28source%2Ccorrection%2C%2A%2Cfile%3D__FILE__%2Cline%3D__LINE__%2C%2A%2Areplacements%29-instance-method" class="signature"><strong>#expect_correction</strong>(source, correction, *, file = __FILE__, line = __LINE__, **replacements)</a>
         
       </li>
     
@@ -1383,18 +1408,18 @@ issue messages with <code>[...]</code>:</p>
     Instance Method Detail
   </h2>
   
-    <div class="entry-detail" id="expect_correction(source,correction,*,file=__FILE__,line=__LINE__)-instance-method">
+    <div class="entry-detail" id="expect_correction(source,correction,*,file=__FILE__,line=__LINE__,**replacements)-instance-method">
       <div class="signature">
         
-        def <strong>expect_correction</strong>(source, correction, *, file = __FILE__, line = __LINE__)
+        def <strong>expect_correction</strong>(source, correction, *, file = __FILE__, line = __LINE__, **replacements)
 
-        <a class="method-permalink" href="#expect_correction%28source%2Ccorrection%2C%2A%2Cfile%3D__FILE__%2Cline%3D__LINE__%29-instance-method">#</a>
+        <a class="method-permalink" href="#expect_correction%28source%2Ccorrection%2C%2A%2Cfile%3D__FILE__%2Cline%3D__LINE__%2C%2A%2Areplacements%29-instance-method">#</a>
       </div>
       
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/spec/expect_issue.cr#L130" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/spec/expect_issue.cr#L130" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1410,7 +1435,7 @@ issue messages with <code>[...]</code>:</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/spec/expect_issue.cr#L97" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/spec/expect_issue.cr#L97" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1426,7 +1451,7 @@ issue messages with <code>[...]</code>:</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/spec/expect_issue.cr#L145" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/spec/expect_issue.cr#L158" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1442,7 +1467,7 @@ issue messages with <code>[...]</code>:</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/spec/expect_issue.cr#L155" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/spec/expect_issue.cr#L168" target="_blank">View source</a>]
         
       </div>
     </div>

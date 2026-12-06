@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="generator" content="Crystal Docs 1.20.3">
+<meta name="generator" content="Crystal Docs 1.21.0">
 <meta name="crystal_docs.project_version" content="master">
 <meta name="crystal_docs.project_name" content="ameba">
 
@@ -109,6 +109,11 @@
       
     </li>
   
+  <li class=" " data-id="ameba/Ameba/AST/EnclosingLoopVisitor" data-name="ameba::ast::enclosingloopvisitor">
+      <a href="../../Ameba/AST/EnclosingLoopVisitor.html">EnclosingLoopVisitor</a>
+      
+    </li>
+  
   <li class=" " data-id="ameba/Ameba/AST/FlowExpression" data-name="ameba::ast::flowexpression">
       <a href="../../Ameba/AST/FlowExpression.html">FlowExpression</a>
       
@@ -146,6 +151,16 @@
   
 </ul>
 
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/AST/LoopBreakVisitor" data-name="ameba::ast::loopbreakvisitor">
+      <a href="../../Ameba/AST/LoopBreakVisitor.html">LoopBreakVisitor</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/AST/MacroCodeScanner" data-name="ameba::ast::macrocodescanner">
+      <a href="../../Ameba/AST/MacroCodeScanner.html">MacroCodeScanner</a>
       
     </li>
   
@@ -196,6 +211,11 @@
   
   <li class=" " data-id="ameba/Ameba/AST/Scope" data-name="ameba::ast::scope">
       <a href="../../Ameba/AST/Scope.html">Scope</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/AST/ScopeBuilding" data-name="ameba::ast::scopebuilding">
+      <a href="../../Ameba/AST/ScopeBuilding.html">ScopeBuilding</a>
       
     </li>
   
@@ -256,6 +276,11 @@
   
   <li class=" " data-id="ameba/Ameba/Ext/Location" data-name="ameba::ext::location">
       <a href="../../Ameba/Ext/Location.html">Location</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/Ext/Rescue" data-name="ameba::ext::rescue">
+      <a href="../../Ameba/Ext/Rescue.html">Rescue</a>
       
     </li>
   
@@ -1209,7 +1234,7 @@
     Overview
   </h2>
 
-  <p>A base formatter for all formatters. It uses <code><a href="../../Ameba/Formatter/BaseFormatter.html#output%3AIO%3A%3AFileDescriptor%7CIO%3A%3AMemory-instance-method">#output</a></code> IO
+  <p>A base formatter for all formatters. It uses <code><a href="../../Ameba/Formatter/BaseFormatter.html#output%3AIO-instance-method">#output</a></code> IO
 to report results and also implements stub methods for
 callbacks in <code><a href="../../Ameba/Runner.html#run-instance-method">Ameba::Runner#run</a></code> method.</p>
 
@@ -1260,7 +1285,7 @@ callbacks in <code><a href="../../Ameba/Runner.html#run-instance-method">Ameba::
   </h2>
   
     
-      <a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/formatter/base_formatter.cr#L8" target="_blank">
+      <a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/formatter/base_formatter.cr#L8" target="_blank">
         ameba/formatter/base_formatter.cr
       </a>
     
@@ -1318,9 +1343,7 @@ callbacks in <code><a href="../../Ameba/Runner.html#run-instance-method">Ameba::
       </li>
     
       <li class="entry-summary">
-        <a href="#output%3AIO%3A%3AFileDescriptor%7CIO%3A%3AMemory-instance-method" class="signature"><strong>#output</strong> : IO::FileDescriptor | IO::Memory</a>
-        
-          <div class="summary"><p><span class="flag orange">TODO</span>  allow other IOs</p></div>
+        <a href="#output%3AIO-instance-method" class="signature"><strong>#output</strong> : IO</a>
         
       </li>
     
@@ -1400,7 +1423,7 @@ callbacks in <code><a href="../../Ameba/Runner.html#run-instance-method">Ameba::
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/formatter/base_formatter.cr#L13" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/formatter/base_formatter.cr#L12" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1432,7 +1455,7 @@ callbacks in <code><a href="../../Ameba/Runner.html#run-instance-method">Ameba::
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/formatter/base_formatter.cr#L11" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/formatter/base_formatter.cr#L10" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1454,28 +1477,23 @@ A list of inspected sources is passed as an argument.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/formatter/base_formatter.cr#L34" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/formatter/base_formatter.cr#L33" target="_blank">View source</a>]
         
       </div>
     </div>
   
-    <div class="entry-detail" id="output:IO::FileDescriptor|IO::Memory-instance-method">
+    <div class="entry-detail" id="output:IO-instance-method">
       <div class="signature">
         
-        def <strong>output</strong> : IO::FileDescriptor | IO::Memory
+        def <strong>output</strong> : IO
 
-        <a class="method-permalink" href="#output%3AIO%3A%3AFileDescriptor%7CIO%3A%3AMemory-instance-method">#</a>
+        <a class="method-permalink" href="#output%3AIO-instance-method">#</a>
       </div>
-      
-        <div class="doc">
-          
-          <p><span class="flag orange">TODO</span>  allow other IOs</p>
-        </div>
       
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/formatter/base_formatter.cr#L10" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/formatter/base_formatter.cr#L9" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1498,7 +1516,7 @@ A corresponding source is passed as an argument.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/formatter/base_formatter.cr#L30" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/formatter/base_formatter.cr#L29" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1521,7 +1539,7 @@ A corresponding source is passed as an argument.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/formatter/base_formatter.cr#L24" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/formatter/base_formatter.cr#L23" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1543,7 +1561,7 @@ A list of sources to inspect is passed as an argument.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/formatter/base_formatter.cr#L18" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/formatter/base_formatter.cr#L17" target="_blank">View source</a>]
         
       </div>
     </div>

@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="generator" content="Crystal Docs 1.20.3">
+<meta name="generator" content="Crystal Docs 1.21.0">
 <meta name="crystal_docs.project_version" content="master">
 <meta name="crystal_docs.project_name" content="ameba">
 
@@ -109,6 +109,11 @@
       
     </li>
   
+  <li class=" " data-id="ameba/Ameba/AST/EnclosingLoopVisitor" data-name="ameba::ast::enclosingloopvisitor">
+      <a href="Ameba/AST/EnclosingLoopVisitor.html">EnclosingLoopVisitor</a>
+      
+    </li>
+  
   <li class=" " data-id="ameba/Ameba/AST/FlowExpression" data-name="ameba::ast::flowexpression">
       <a href="Ameba/AST/FlowExpression.html">FlowExpression</a>
       
@@ -146,6 +151,16 @@
   
 </ul>
 
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/AST/LoopBreakVisitor" data-name="ameba::ast::loopbreakvisitor">
+      <a href="Ameba/AST/LoopBreakVisitor.html">LoopBreakVisitor</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/AST/MacroCodeScanner" data-name="ameba::ast::macrocodescanner">
+      <a href="Ameba/AST/MacroCodeScanner.html">MacroCodeScanner</a>
       
     </li>
   
@@ -196,6 +211,11 @@
   
   <li class=" " data-id="ameba/Ameba/AST/Scope" data-name="ameba::ast::scope">
       <a href="Ameba/AST/Scope.html">Scope</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/AST/ScopeBuilding" data-name="ameba::ast::scopebuilding">
+      <a href="Ameba/AST/ScopeBuilding.html">ScopeBuilding</a>
       
     </li>
   
@@ -256,6 +276,11 @@
   
   <li class=" " data-id="ameba/Ameba/Ext/Location" data-name="ameba::ext::location">
       <a href="Ameba/Ext/Location.html">Location</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/Ext/Rescue" data-name="ameba::ext::rescue">
+      <a href="Ameba/Ext/Rescue.html">Rescue</a>
       
     </li>
   
@@ -1187,7 +1212,7 @@
 
 <div class="main-content">
 <p align="center">
-  <img src="https://raw.githubusercontent.com/veelenga/bin/master/ameba/logo.png" width="800">
+  <img src="https://raw.githubusercontent.com/veelenga/bin/master/ameba/logo.png" width="800" alt="Ameba logo">
   <h3 align="center">Ameba</h3>
   <p align="center">Code style linter for Crystal<p>
   <p align="center">
@@ -1214,7 +1239,7 @@
 <li><a href="#installation">Installation</a>
 <ul>
 <li><a href="#as-a-project-dependency">As a project dependency</a></li>
-<li><a href="#os-x">OS X</a></li>
+<li><a href="#homebrew">Homebrew</a></li>
 <li><a href="#docker">Docker</a></li>
 <li><a href="#from-sources">From sources</a></li>
 </ul>
@@ -1325,11 +1350,11 @@ target to the <code>shard.yml</code> file:</p>
 <p>You can also just run the <code>lib/ameba/bin/ameba.cr</code> file, compiling it on the fly,
 which is the slowest option:</p>
 <pre><code class="language-sh">$ lib/ameba/bin/ameba.cr</code></pre>
-<h3><a id="os-x" class="anchor" href="#os-x">
+<h3><a id="homebrew" class="anchor" href="#homebrew">
   <svg class="octicon-link" aria-hidden="true">
     <use href="#octicon-link"/>
   </svg>
-</a>OS X</h3>
+</a>Homebrew</h3>
 <pre><code class="language-sh">$ brew tap crystal-ameba/ameba
 $ brew install ameba</code></pre>
 <h3><a id="docker" class="anchor" href="#docker">
@@ -1415,10 +1440,12 @@ time <span class="o">=</span> <span class="t">Time</span>.epoch(<span class="n">
   </svg>
 </a>Editors &amp; integrations</h2>
 <ul>
+<li>Ameba Language Server: <a href="https://github.com/crystal-ameba/ameba-ls">ameba-ls</a></li>
 <li>Vim: <a href="https://github.com/rhysd/vim-crystal">vim-crystal</a>, <a href="https://github.com/w0rp/ale">Ale</a></li>
 <li>Emacs: <a href="https://github.com/crystal-ameba/ameba.el">ameba.el</a></li>
 <li>Sublime Text: <a href="https://github.com/epergo/SublimeLinter-contrib-ameba">Sublime Linter Ameba</a></li>
-<li>VSCode: <a href="https://github.com/crystal-ameba/vscode-crystal-ameba">vscode-crystal-ameba</a></li>
+<li>VS Code: <a href="https://github.com/crystal-ameba/vscode-crystal-ameba">vscode-crystal-ameba</a></li>
+<li>Zed (via Ameba LS): <a href="https://zed.dev/extensions/crystal">Crystal — Zed extension</a></li>
 <li>Codacy: <a href="https://github.com/codacy/codacy-ameba">codacy-ameba</a></li>
 <li>GitHub Actions: <a href="https://github.com/crystal-ameba/github-action">github-action</a></li>
 </ul>

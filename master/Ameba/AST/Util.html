@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="generator" content="Crystal Docs 1.20.3">
+<meta name="generator" content="Crystal Docs 1.21.0">
 <meta name="crystal_docs.project_version" content="master">
 <meta name="crystal_docs.project_name" content="ameba">
 
@@ -109,6 +109,11 @@
       
     </li>
   
+  <li class=" " data-id="ameba/Ameba/AST/EnclosingLoopVisitor" data-name="ameba::ast::enclosingloopvisitor">
+      <a href="../../Ameba/AST/EnclosingLoopVisitor.html">EnclosingLoopVisitor</a>
+      
+    </li>
+  
   <li class=" " data-id="ameba/Ameba/AST/FlowExpression" data-name="ameba::ast::flowexpression">
       <a href="../../Ameba/AST/FlowExpression.html">FlowExpression</a>
       
@@ -146,6 +151,16 @@
   
 </ul>
 
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/AST/LoopBreakVisitor" data-name="ameba::ast::loopbreakvisitor">
+      <a href="../../Ameba/AST/LoopBreakVisitor.html">LoopBreakVisitor</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/AST/MacroCodeScanner" data-name="ameba::ast::macrocodescanner">
+      <a href="../../Ameba/AST/MacroCodeScanner.html">MacroCodeScanner</a>
       
     </li>
   
@@ -196,6 +211,11 @@
   
   <li class=" " data-id="ameba/Ameba/AST/Scope" data-name="ameba::ast::scope">
       <a href="../../Ameba/AST/Scope.html">Scope</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/AST/ScopeBuilding" data-name="ameba::ast::scopebuilding">
+      <a href="../../Ameba/AST/ScopeBuilding.html">ScopeBuilding</a>
       
     </li>
   
@@ -256,6 +276,11 @@
   
   <li class=" " data-id="ameba/Ameba/Ext/Location" data-name="ameba::ext::location">
       <a href="../../Ameba/Ext/Location.html">Location</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/Ext/Rescue" data-name="ameba::ext::rescue">
+      <a href="../../Ameba/Ext/Rescue.html">Rescue</a>
       
     </li>
   
@@ -1207,7 +1232,7 @@
     Overview
   </h2>
 
-  <p>Utility module for Ameba's rules.</p>
+  <p>Helpers for correcting <code>return</code>, <code>break</code> and <code>next</code>.</p>
 
 
 
@@ -1251,7 +1276,13 @@
     
       <li class="other-type"><a href="../../Ameba/AST/FlowExpressionVisitor.html">Ameba::AST::FlowExpressionVisitor</a></li>
     
+      <li class="other-type"><a href="../../Ameba/AST/LivenessAnalyzer.html">Ameba::AST::LivenessAnalyzer</a></li>
+    
       <li class="other-type"><a href="../../Ameba/AST/ReachingDefinitionAnalyzer.html">Ameba::AST::ReachingDefinitionAnalyzer</a></li>
+    
+      <li class="other-type"><a href="../../Ameba/AST/Scope.html">Ameba::AST::Scope</a></li>
+    
+      <li class="other-type"><a href="../../Ameba/AST/ScopeVisitor.html">Ameba::AST::ScopeVisitor</a></li>
     
       <li class="other-type"><a href="../../Ameba/Reportable.html">Ameba::Reportable</a></li>
     
@@ -1260,8 +1291,6 @@
       <li class="other-type"><a href="../../Ameba/Rule/Lint/AmbiguousAssignment.html">Ameba::Rule::Lint::AmbiguousAssignment</a></li>
     
       <li class="other-type"><a href="../../Ameba/Rule/Lint/BadDirective.html">Ameba::Rule::Lint::BadDirective</a></li>
-    
-      <li class="other-type"><a href="../../Ameba/Rule/Lint/ComparisonToBoolean.html">Ameba::Rule::Lint::ComparisonToBoolean</a></li>
     
       <li class="other-type"><a href="../../Ameba/Rule/Lint/DebuggerStatement.html">Ameba::Rule::Lint::DebuggerStatement</a></li>
     
@@ -1287,6 +1316,10 @@
     
       <li class="other-type"><a href="../../Ameba/Rule/Lint/RedundantStringCoercion.html">Ameba::Rule::Lint::RedundantStringCoercion</a></li>
     
+      <li class="other-type"><a href="../../Ameba/Rule/Lint/RedundantWithIndex.html">Ameba::Rule::Lint::RedundantWithIndex</a></li>
+    
+      <li class="other-type"><a href="../../Ameba/Rule/Lint/RedundantWithObject.html">Ameba::Rule::Lint::RedundantWithObject</a></li>
+    
       <li class="other-type"><a href="../../Ameba/Rule/Lint/RequireParentheses.html">Ameba::Rule::Lint::RequireParentheses</a></li>
     
       <li class="other-type"><a href="../../Ameba/Rule/Lint/SharedVarInFiber.html">Ameba::Rule::Lint::SharedVarInFiber</a></li>
@@ -1298,6 +1331,8 @@
       <li class="other-type"><a href="../../Ameba/Rule/Lint/SpecFocus.html">Ameba::Rule::Lint::SpecFocus</a></li>
     
       <li class="other-type"><a href="../../Ameba/Rule/Lint/TopLevelOperatorDefinition.html">Ameba::Rule::Lint::TopLevelOperatorDefinition</a></li>
+    
+      <li class="other-type"><a href="../../Ameba/Rule/Lint/TrailingRescueException.html">Ameba::Rule::Lint::TrailingRescueException</a></li>
     
       <li class="other-type"><a href="../../Ameba/Rule/Lint/UnneededDisableDirective.html">Ameba::Rule::Lint::UnneededDisableDirective</a></li>
     
@@ -1312,6 +1347,8 @@
       <li class="other-type"><a href="../../Ameba/Rule/Naming/AccessorMethodName.html">Ameba::Rule::Naming::AccessorMethodName</a></li>
     
       <li class="other-type"><a href="../../Ameba/Rule/Naming/BinaryOperatorParameterName.html">Ameba::Rule::Naming::BinaryOperatorParameterName</a></li>
+    
+      <li class="other-type"><a href="../../Ameba/Rule/Naming/BlockParameterName.html">Ameba::Rule::Naming::BlockParameterName</a></li>
     
       <li class="other-type"><a href="../../Ameba/Rule/Naming/QueryBoolMethods.html">Ameba::Rule::Naming::QueryBoolMethods</a></li>
     
@@ -1341,9 +1378,13 @@
     
       <li class="other-type"><a href="../../Ameba/Rule/Performance/TimesMap.html">Ameba::Rule::Performance::TimesMap</a></li>
     
+      <li class="other-type"><a href="../../Ameba/Rule/Style/ArrayLiteralSyntax.html">Ameba::Rule::Style::ArrayLiteralSyntax</a></li>
+    
       <li class="other-type"><a href="../../Ameba/Rule/Style/CallParentheses.html">Ameba::Rule::Style::CallParentheses</a></li>
     
       <li class="other-type"><a href="../../Ameba/Rule/Style/GuardClause.html">Ameba::Rule::Style::GuardClause</a></li>
+    
+      <li class="other-type"><a href="../../Ameba/Rule/Style/HashLiteralSyntax.html">Ameba::Rule::Style::HashLiteralSyntax</a></li>
     
       <li class="other-type"><a href="../../Ameba/Rule/Style/HeredocEscape.html">Ameba::Rule::Style::HeredocEscape</a></li>
     
@@ -1392,8 +1433,15 @@
   </h2>
   
     
-      <a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L2" target="_blank">
+      <a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L2" target="_blank">
         ameba/ast/util.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util/control_expression.cr#L2" target="_blank">
+        ameba/ast/util/control_expression.cr
       </a>
     
     <br/>
@@ -1428,9 +1476,65 @@
       </li>
     
       <li class="entry-summary">
-        <a href="#control_exp_code%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29-instance-method" class="signature"><strong>#control_exp_code</strong>(node : Crystal::ControlExpression, code_lines)</a>
+        <a href="#all_block_args%28node%3ACrystal%3A%3ABlock%29%3AArray%28Crystal%3A%3AVar%29-instance-method" class="signature"><strong>#all_block_args</strong>(node : Crystal::Block) : Array(Crystal::Var)</a>
+        
+          <div class="summary"><p>Returns all of the block arguments within the <em>node</em> as variables, with the unpacked arguments substituted in place of their (unnamed) placeholder arguments (i.e.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#assigned_var%28target%3ACrystal%3A%3AASTNode%29%3ACrystal%3A%3AVar%7CNil-instance-method" class="signature"><strong>#assigned_var</strong>(target : Crystal::ASTNode) : Crystal::Var | Nil</a>
+        
+          <div class="summary"><p>Returns the local variable assigned by the given assignment <em>target</em>, unwrapping the splat (i.e.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#balanced_parentheses%3F%28node%2Ccode_lines%29%3ABool-instance-method" class="signature"><strong>#balanced_parentheses?</strong>(node, code_lines) : Bool</a>
+        
+          <div class="summary"><p>Returns <code>true</code> if the source of the node has as many opening parentheses as closing ones, <code>false</code> otherwise.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#block_args_at%28node%3ACrystal%3A%3ABlock%2Cindex%3AInt%29%3AArray%28Crystal%3A%3AVar%29-instance-method" class="signature"><strong>#block_args_at</strong>(node : Crystal::Block, index : Int) : Array(Crystal::Var)</a>
+        
+          <div class="summary"><p>Returns the block arguments bound by the <em>index</em>-th parameter of the <em>node</em>, with the unpacked arguments substituted in place of their (unnamed) placeholder argument (i.e.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#control_exp_code%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%2C%2A%2Coperand%3Dfalse%29-instance-method" class="signature"><strong>#control_exp_code</strong>(node : Crystal::ControlExpression, code_lines, *, operand = <span class="n">false</span>)</a>
         
           <div class="summary"><p>Returns the exp code of a control expression.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#control_exp_end_location%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29%3ACrystal%3A%3ALocation%7CNil-instance-method" class="signature"><strong>#control_exp_end_location</strong>(node : Crystal::ControlExpression, code_lines) : Crystal::Location | Nil</a>
+        
+          <div class="summary"><p>Returns the end location of a control expression, including the closing parenthesis of <code>return(1)</code>, which <code>node.end_location</code> leaves out.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#control_exp_parenthesized%3F%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29%3ABool-instance-method" class="signature"><strong>#control_exp_parenthesized?</strong>(node : Crystal::ControlExpression, code_lines) : Bool</a>
+        
+          <div class="summary"><p>Returns <code>true</code> if the arguments of a control expression are in parentheses directly following its keyword (e.g.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#control_exp_replaceable%3F%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29%3ABool-instance-method" class="signature"><strong>#control_exp_replaceable?</strong>(node : Crystal::ControlExpression, code_lines) : Bool</a>
+        
+          <div class="summary"><p>Returns <code>true</code> if a control expression with arguments can be replaced.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#control_exp_replacement%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%2C%2A%2Coperand%3Dfalse%29-instance-method" class="signature"><strong>#control_exp_replacement</strong>(node : Crystal::ControlExpression, code_lines, *, operand = <span class="n">false</span>)</a>
+        
+          <div class="summary"><p>Returns the arguments of <code>Corrector#replace</code> which remove the keyword of a control expression, or <code>nil</code> if the correction wouldn't be safe.</p></div>
         
       </li>
     
@@ -1449,9 +1553,30 @@
       </li>
     
       <li class="entry-summary">
+        <a href="#endless_loop%3F%28node%29%3ABool-instance-method" class="signature"><strong>#endless_loop?</strong>(node) : Bool</a>
+        
+          <div class="summary"><p>Returns <code>true</code> if <em>node</em> represents a loop never finishing normally, i.e.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#endless_loop_condition%3F%28node%29%3ABool-instance-method" class="signature"><strong>#endless_loop_condition?</strong>(node) : Bool</a>
+        
+          <div class="summary"><p>Returns <code>true</code> if <em>node</em> represents a loop never left through its condition, i.e.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#exhaustive_branches%3F%28node%3ACrystal%3A%3ACase%7CCrystal%3A%3ASelect%29%3ABool-instance-method" class="signature"><strong>#exhaustive_branches?</strong>(node : Crystal::Case | Crystal::Select) : Bool</a>
+        
+          <div class="summary"><p>Returns <code>true</code> if <em>node</em> (<code>case</code> or <code>select</code>) always executes one of its <code>when</code> branches when it has no <code>else</code>, i.e.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
         <a href="#exit%3F%28node%29-instance-method" class="signature"><strong>#exit?</strong>(node)</a>
         
-          <div class="summary"><p>Returns <code>true</code> if node represents <code>exit</code> method call.</p></div>
+          <div class="summary"><p>Returns <code>true</code> if node represents <code>exit</code> (or <code>Process.exit</code>) method call.</p></div>
         
       </li>
     
@@ -1463,7 +1588,7 @@
       </li>
     
       <li class="entry-summary">
-        <a href="#flow_expression%3F%28node%2Cin_loop%3Dfalse%29-instance-method" class="signature"><strong>#flow_expression?</strong>(node, in_loop = <span class="n">false</span>)</a>
+        <a href="#flow_expression%3F%28node%2Cin_loop%3Dfalse%2C%2A%2Cin_type_body%3Dfalse%29-instance-method" class="signature"><strong>#flow_expression?</strong>(node, in_loop = <span class="n">false</span>, *, in_type_body = <span class="n">false</span>)</a>
         
           <div class="summary"><p>Returns <code>true</code> if node is a flow expression, <code>false</code> if not.</p></div>
         
@@ -1587,7 +1712,7 @@
       <li class="entry-summary">
         <a href="#raise%3F%28node%29-instance-method" class="signature"><strong>#raise?</strong>(node)</a>
         
-          <div class="summary"><p>Returns <code>true</code> if node represents <code>raise</code> method call.</p></div>
+          <div class="summary"><p>Returns <code>true</code> if node represents <code>raise</code> method call, including the custom ones taking additional arguments (i.e.</p></div>
         
       </li>
     
@@ -1609,6 +1734,13 @@
         <a href="#short_block%3F%28node%2Ccode_lines%29-instance-method" class="signature"><strong>#short_block?</strong>(node, code_lines)</a>
         
           <div class="summary"><p>Returns <code>true</code> if <em>node</em> represents a short block version (<code>&amp;.foo?</code>).</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#single_block_arg%28node%3ACrystal%3A%3ABlock%29%3ACrystal%3A%3AVar%7CNil-instance-method" class="signature"><strong>#single_block_arg</strong>(node : Crystal::Block) : Crystal::Var | Nil</a>
+        
+          <div class="summary"><p>Returns the only argument of the block <em>node</em>, bound to the yielded value as a whole (i.e.</p></div>
         
       </li>
     
@@ -1680,29 +1812,220 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L231" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L362" target="_blank">View source</a>]
         
       </div>
     </div>
   
-    <div class="entry-detail" id="control_exp_code(node:Crystal::ControlExpression,code_lines)-instance-method">
+    <div class="entry-detail" id="all_block_args(node:Crystal::Block):Array(Crystal::Var)-instance-method">
       <div class="signature">
         
-        def <strong>control_exp_code</strong>(node : Crystal::ControlExpression, code_lines)
+        def <strong>all_block_args</strong>(node : Crystal::Block) : Array(Crystal::Var)
 
-        <a class="method-permalink" href="#control_exp_code%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29-instance-method">#</a>
+        <a class="method-permalink" href="#all_block_args%28node%3ACrystal%3A%3ABlock%29%3AArray%28Crystal%3A%3AVar%29-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns all of the block arguments within the <em>node</em> as variables,
+with the unpacked arguments substituted in place of their (unnamed)
+placeholder arguments (i.e. <code>foo</code>, <code>bar</code>, <code>baz</code> and <code>bat</code> in
+<code>|foo, (bar, *baz), bat|</code>).</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L109" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="assigned_var(target:Crystal::ASTNode):Crystal::Var|Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>assigned_var</strong>(target : Crystal::ASTNode) : Crystal::Var | Nil
+
+        <a class="method-permalink" href="#assigned_var%28target%3ACrystal%3A%3AASTNode%29%3ACrystal%3A%3AVar%7CNil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns the local variable assigned by the given assignment <em>target</em>,
+unwrapping the splat (i.e. <code>b</code> in <code>a, *b = 1, 2, 3</code>), or <code>nil</code> if it's not
+a local variable (i.e. an instance variable, or an underscore).</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L159" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="balanced_parentheses?(node,code_lines):Bool-instance-method">
+      <div class="signature">
+        
+        def <strong>balanced_parentheses?</strong>(node, code_lines) : Bool
+
+        <a class="method-permalink" href="#balanced_parentheses%3F%28node%2Ccode_lines%29%3ABool-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns <code>true</code> if the source of the node has as many
+opening parentheses as closing ones, <code>false</code> otherwise.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L213" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="block_args_at(node:Crystal::Block,index:Int):Array(Crystal::Var)-instance-method">
+      <div class="signature">
+        
+        def <strong>block_args_at</strong>(node : Crystal::Block, index : Int) : Array(Crystal::Var)
+
+        <a class="method-permalink" href="#block_args_at%28node%3ACrystal%3A%3ABlock%2Cindex%3AInt%29%3AArray%28Crystal%3A%3AVar%29-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns the block arguments bound by the <em>index</em>-th parameter of the <em>node</em>,
+with the unpacked arguments substituted in place of their (unnamed)
+placeholder argument (i.e. <code>bar</code> and <code>baz</code> for index <code>1</code> in
+<code>|foo, (bar, *baz), bat|</code>).</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L121" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="control_exp_code(node:Crystal::ControlExpression,code_lines,*,operand=false)-instance-method">
+      <div class="signature">
+        
+        def <strong>control_exp_code</strong>(node : Crystal::ControlExpression, code_lines, *, operand = <span class="n">false</span>)
+
+        <a class="method-permalink" href="#control_exp_code%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%2C%2A%2Coperand%3Dfalse%29-instance-method">#</a>
       </div>
       
         <div class="doc">
           
           <p>Returns the exp code of a control expression.
 Wraps implicit tuple literal with curly brackets (e.g. multi-return).</p>
+<p>Arguments in parentheses (e.g. <code>return(1)</code>) keep them, unless they're
+not needed to preserve the meaning of the code. Returns <code>nil</code> if the
+closing parenthesis can't be found, or dropping it would drop a comment.</p>
+<p>Code which replaces an <em>operand</em> of an operator gets wrapped in
+parentheses if needed, since <code>a || return b ? 1 : 2</code> differs from <code>a || b ? 1 : 2</code>.</p>
         </div>
       
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L330" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util/control_expression.cr#L24" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="control_exp_end_location(node:Crystal::ControlExpression,code_lines):Crystal::Location|Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>control_exp_end_location</strong>(node : Crystal::ControlExpression, code_lines) : <a href="../../Crystal/Location.html">Crystal::Location</a> | Nil
+
+        <a class="method-permalink" href="#control_exp_end_location%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29%3ACrystal%3A%3ALocation%7CNil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns the end location of a control expression, including the closing
+parenthesis of <code>return(1)</code>, which <code>node.end_location</code> leaves out.</p>
+<p>Falls back to <code>node.end_location</code> if the parenthesis can't be found,
+which is the case for heredocs (e.g. <code>return(&lt;&lt;-TEXT)</code>).</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util/control_expression.cr#L149" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="control_exp_parenthesized?(node:Crystal::ControlExpression,code_lines):Bool-instance-method">
+      <div class="signature">
+        
+        def <strong>control_exp_parenthesized?</strong>(node : Crystal::ControlExpression, code_lines) : Bool
+
+        <a class="method-permalink" href="#control_exp_parenthesized%3F%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29%3ABool-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns <code>true</code> if the arguments of a control expression
+are in parentheses directly following its keyword (e.g. <code>return(1)</code>).</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util/control_expression.cr#L94" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="control_exp_replaceable?(node:Crystal::ControlExpression,code_lines):Bool-instance-method">
+      <div class="signature">
+        
+        def <strong>control_exp_replaceable?</strong>(node : Crystal::ControlExpression, code_lines) : Bool
+
+        <a class="method-permalink" href="#control_exp_replaceable%3F%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29%3ABool-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns <code>true</code> if a control expression with arguments can be replaced.</p>
+<p>If they're in parentheses, that requires finding the closing one, not
+losing a comment, keeping heredocs intact, and not gluing the code to
+what follows (e.g. <code>return(a)if b</code> to <code>aif b</code>).</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util/control_expression.cr#L106" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="control_exp_replacement(node:Crystal::ControlExpression,code_lines,*,operand=false)-instance-method">
+      <div class="signature">
+        
+        def <strong>control_exp_replacement</strong>(node : Crystal::ControlExpression, code_lines, *, operand = <span class="n">false</span>)
+
+        <a class="method-permalink" href="#control_exp_replacement%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%2C%2A%2Coperand%3Dfalse%29-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns the arguments of <code>Corrector#replace</code> which remove the keyword of
+a control expression, or <code>nil</code> if the correction wouldn't be safe.</p>
+<p>See <code><a href="../../Ameba/AST/Util.html#control_exp_code%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%2C%2A%2Coperand%3Dfalse%29-instance-method">#control_exp_code</a></code> for the meaning of <em>operand</em>.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util/control_expression.cr#L7" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1723,7 +2046,7 @@ Wraps implicit tuple literal with curly brackets (e.g. multi-return).</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L65" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L65" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1744,7 +2067,74 @@ Wraps implicit tuple literal with curly brackets (e.g. multi-return).</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L6" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L6" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="endless_loop?(node):Bool-instance-method">
+      <div class="signature">
+        
+        def <strong>endless_loop?</strong>(node) : Bool
+
+        <a class="method-permalink" href="#endless_loop%3F%28node%29%3ABool-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns <code>true</code> if <em>node</em> represents a loop never finishing normally,
+i.e. <code>while true</code>, <code>until false</code> or <code>loop do</code> without a <code>break</code> in its body.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L398" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="endless_loop_condition?(node):Bool-instance-method">
+      <div class="signature">
+        
+        def <strong>endless_loop_condition?</strong>(node) : Bool
+
+        <a class="method-permalink" href="#endless_loop_condition%3F%28node%29%3ABool-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns <code>true</code> if <em>node</em> represents a loop never left through its condition,
+i.e. <code>while true</code> or <code>until false</code>.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L388" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="exhaustive_branches?(node:Crystal::Case|Crystal::Select):Bool-instance-method">
+      <div class="signature">
+        
+        def <strong>exhaustive_branches?</strong>(node : Crystal::Case | Crystal::Select) : Bool
+
+        <a class="method-permalink" href="#exhaustive_branches%3F%28node%3ACrystal%3A%3ACase%7CCrystal%3A%3ASelect%29%3ABool-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns <code>true</code> if <em>node</em> (<code>case</code> or <code>select</code>) always executes one of its
+<code>when</code> branches when it has no <code>else</code>, i.e. <code>select</code> blocking until one of
+them gets executed, or exhaustive <code>case ... in</code> covering all of the values.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L382" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1759,13 +2149,13 @@ Wraps implicit tuple literal with curly brackets (e.g. multi-return).</p>
       
         <div class="doc">
           
-          <p>Returns <code>true</code> if node represents <code>exit</code> method call.</p>
+          <p>Returns <code>true</code> if node represents <code>exit</code> (or <code>Process.exit</code>) method call.</p>
         </div>
       
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L225" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L355" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1788,17 +2178,17 @@ or special call node that interrupts execution (i.e. raise, exit, abort).</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L155" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L222" target="_blank">View source</a>]
         
       </div>
     </div>
   
-    <div class="entry-detail" id="flow_expression?(node,in_loop=false)-instance-method">
+    <div class="entry-detail" id="flow_expression?(node,in_loop=false,*,in_type_body=false)-instance-method">
       <div class="signature">
         
-        def <strong>flow_expression?</strong>(node, in_loop = <span class="n">false</span>)
+        def <strong>flow_expression?</strong>(node, in_loop = <span class="n">false</span>, *, in_type_body = <span class="n">false</span>)
 
-        <a class="method-permalink" href="#flow_expression%3F%28node%2Cin_loop%3Dfalse%29-instance-method">#</a>
+        <a class="method-permalink" href="#flow_expression%3F%28node%2Cin_loop%3Dfalse%2C%2A%2Cin_type_body%3Dfalse%29-instance-method">#</a>
       </div>
       
         <div class="doc">
@@ -1819,12 +2209,14 @@ a flow command <code>return</code>:</p>
   <span class="k">return</span> <span class="n">:positive</span>
 <span class="k">end</span></code></pre>
 <p>That's because not all branches return(i.e. <code>else</code> is missing).</p>
+<p>Pass <em>in_type_body</em> if the <em>node</em> is placed directly within the body of
+a class or a module, where <code>@foo = bar</code> and <code>@@foo = bar</code> are initializers.</p>
         </div>
       
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L193" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L263" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1846,7 +2238,7 @@ with either <code>node.block</code> or <code>node.block_arg</code> set, <code>fa
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L92" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L92" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1868,7 +2260,7 @@ with either <code>node.block</code> or <code>node.block_arg</code> set, <code>fa
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L85" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L85" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1889,7 +2281,7 @@ with either <code>node.block</code> or <code>node.block_arg</code> set, <code>fa
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L302" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L464" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1910,7 +2302,7 @@ with either <code>node.block</code> or <code>node.block_arg</code> set, <code>fa
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L321" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L483" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1931,7 +2323,7 @@ with either <code>node.block</code> or <code>node.block_arg</code> set, <code>fa
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L71" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L71" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1952,7 +2344,7 @@ with either <code>node.block</code> or <code>node.block_arg</code> set, <code>fa
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L237" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L368" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1975,7 +2367,7 @@ off-by-one error.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L401" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L549" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1996,7 +2388,7 @@ off-by-one error.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L368" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L516" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2012,7 +2404,7 @@ off-by-one error.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L355" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L503" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2028,7 +2420,7 @@ off-by-one error.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L340" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L488" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2049,7 +2441,7 @@ off-by-one error.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L383" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L531" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2072,7 +2464,7 @@ to determine and cut a piece of source of the node.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L122" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L181" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2093,7 +2485,7 @@ to determine and cut a piece of source of the node.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L308" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L470" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2114,7 +2506,7 @@ to determine and cut a piece of source of the node.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L255" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L417" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2135,7 +2527,7 @@ to determine and cut a piece of source of the node.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L249" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L411" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2157,7 +2549,7 @@ to determine and cut a piece of source of the node.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L108" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L167" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2179,7 +2571,7 @@ matching given <em>name</em>, <code>false</code> otherwise.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L78" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L78" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2194,13 +2586,14 @@ matching given <em>name</em>, <code>false</code> otherwise.</p>
       
         <div class="doc">
           
-          <p>Returns <code>true</code> if node represents <code>raise</code> method call.</p>
+          <p>Returns <code>true</code> if node represents <code>raise</code> method call,
+including the custom ones taking additional arguments (i.e. a location).</p>
         </div>
       
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L219" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L349" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2221,7 +2614,7 @@ matching given <em>name</em>, <code>false</code> otherwise.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L272" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L434" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2242,7 +2635,7 @@ matching given <em>name</em>, <code>false</code> otherwise.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L263" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L425" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2263,7 +2656,30 @@ matching given <em>name</em>, <code>false</code> otherwise.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L292" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L454" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="single_block_arg(node:Crystal::Block):Crystal::Var|Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>single_block_arg</strong>(node : Crystal::Block) : Crystal::Var | Nil
+
+        <a class="method-permalink" href="#single_block_arg%28node%3ACrystal%3A%3ABlock%29%3ACrystal%3A%3AVar%7CNil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns the only argument of the block <em>node</em>, bound to the yielded value
+as a whole (i.e. <code>foo</code> in <code>|foo|</code>), or <code>nil</code> if there's no such argument
+(i.e. in <code>||</code>, <code>|foo, bar|</code>, <code>|*foo|</code> or <code>|(foo, bar)|</code>).</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L149" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2284,7 +2700,7 @@ matching given <em>name</em>, <code>false</code> otherwise.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L130" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L189" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2305,7 +2721,7 @@ matching given <em>name</em>, <code>false</code> otherwise.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L59" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L59" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2326,7 +2742,7 @@ matching given <em>name</em>, <code>false</code> otherwise.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L280" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L442" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2349,7 +2765,7 @@ with either <code>args</code>, <code>splat_index</code>, or <code>double_splat</
       <br/>
       <div>
         
-          [<a href="https://github.com/crystal-ameba/ameba/blob/f53fcd3/src/ameba/ast/util.cr#L100" target="_blank">View source</a>]
+          [<a href="https://github.com/renich/ameba/blob/ce6e81f/src/ameba/ast/util.cr#L100" target="_blank">View source</a>]
         
       </div>
     </div>
